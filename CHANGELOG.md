@@ -8,6 +8,7 @@ Alle nennenswerten Änderungen an diesem Projekt. Das Format folgt lose
 
 ### Geändert — tests/run_all.py auf Englisch
 
+- Comments, tests and notes no longer name private infrastructure (a host or a private tool); wording is neutral. No behaviour change.
 - Docstring und Bilanzzeilen von `tests/run_all.py` sind englisch (alle Repos sind englisch).
 
 ### Geändert — Python 3.13–3.15 (Testkit 0.37.0)
