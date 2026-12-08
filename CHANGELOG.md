@@ -10,6 +10,10 @@ Alle nennenswerten Änderungen an diesem Projekt. Das Format folgt lose
 
 - `.github/CODEOWNERS` names the maintainer as owner of every path; the repository ruleset requires a code-owner review for pull requests from others (the maintainer and the auto-merge app bypass it). Tags cannot be moved or deleted, and the default branch cannot be force-pushed or deleted.
 
+### Geändert
+
+- Contact address is now mail@ollornog.de.
+
 ### Geändert — tests/run_all.py auf Englisch
 
 - Comments, tests and notes no longer name private infrastructure (a host or a private tool); wording is neutral. No behaviour change.
