@@ -8,7 +8,7 @@ Alle nennenswerten Änderungen an diesem Projekt. Das Format folgt lose
 
 ### Hinzugefügt — CODEOWNERS
 
-- `.github/CODEOWNERS` names the maintainer as owner of every path; the repository ruleset requires a code-owner review for pull requests from others (the maintainer and the auto-merge app bypass it).
+- `.github/CODEOWNERS` names the maintainer as owner of every path; the repository ruleset requires a code-owner review for pull requests from others (the maintainer and the auto-merge app bypass it). Tags cannot be moved or deleted, and the default branch cannot be force-pushed or deleted.
 
 ### Geändert — tests/run_all.py auf Englisch
 
