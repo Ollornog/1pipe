@@ -6,6 +6,10 @@ Alle nennenswerten Änderungen an diesem Projekt. Das Format folgt lose
 
 ## [Unreleased]
 
+### Hinzugefügt — CODEOWNERS
+
+- `.github/CODEOWNERS` names the maintainer as owner of every path; the repository ruleset requires a code-owner review for pull requests from others (the maintainer and the auto-merge app bypass it).
+
 ### Geändert — tests/run_all.py auf Englisch
 
 - Comments, tests and notes no longer name private infrastructure (a host or a private tool); wording is neutral. No behaviour change.
