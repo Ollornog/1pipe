@@ -6,10 +6,6 @@ Alle nennenswerten Änderungen an diesem Projekt. Das Format folgt lose
 
 ## [Unreleased]
 
-### Hinzugefügt — CODEOWNERS
-
-- `.github/CODEOWNERS` names the maintainer as owner of every path; the repository ruleset requires a code-owner review for pull requests from others (the maintainer and the auto-merge app bypass it). Tags cannot be moved or deleted, and the default branch cannot be force-pushed or deleted.
-
 ### Geändert
 
 - Contact address is now mail@ollornog.de.
